@@ -1,0 +1,19 @@
+{
+  "name": "taskflow-backend-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TASKFLOW gorev ve proje yonetimi REST API - Node.js ve Express",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}
