@@ -91,7 +91,3 @@ tests/                    Birim ve entegrasyon testleri
 postman/                  Postman koleksiyonu
 docs/                     Proje tasarimi, kurulum notu, gercek test fotograflari
 ```
-
-## Teslim
-
-GitHub reposunu `public` yapin ve kaynak kodunu (`package.json` dahil), `README.md` dosyasini, proje tanitim PDF'ini ve gercek Postman ekran goruntulerini commit edin. Formdaki ayri alanlara proje tasarim PDF, kurulum notu DOCX, en fazla 10 test PNG/JPG ve public GitHub repo baglantisini girin. Formun diger uc proje alani da ayri zorunluluktur; bu repo yalnizca Backend Gelistirme teslimine yoneliktir.
